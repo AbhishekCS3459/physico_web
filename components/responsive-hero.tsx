@@ -96,6 +96,10 @@ export default function ResponsiveHero() {
                     src={slide.image}
                     alt={slide.imageAlt}
                     className="absolute inset-0 h-full w-full object-cover"
+                    // Only the first slide is critical for LCP / Googlebot; others can wait.
+                    loading={slide.title === slides[0].title ? "eager" : "lazy"}
+                    fetchPriority={slide.title === slides[0].title ? "high" : "low"}
+                    decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/55 to-background/20 dark:from-background/86 dark:via-background/62 dark:to-background/30" />
                   <div className="absolute inset-0 bg-gradient-to-t from-background/55 via-transparent to-background/10" />

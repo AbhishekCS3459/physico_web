@@ -28,7 +28,8 @@ export function BrandLogo({
         fill
         className="object-contain object-left hidden dark:block"
         sizes={sizes}
-        priority={priority}
+        // Don't preload the dark logo — default theme is light, so Googlebot skips less.
+        priority={false}
       />
     </div>
   )

@@ -15,7 +15,7 @@ export default function ResponsiveCarouselTestimonials() {
   const testimonialData = [
     {
       title: "Mobility Restored After Surgery",
-      src: "/elderly-woman-smiling.png",
+      src: "/elderly-woman-smiling.jpg",
       content:
         "After my hip replacement, home physiotherapy helped me rebuild strength safely. Every session was personalized and I could recover in comfort at home.",
       author: "Margaret Thompson, 72",
@@ -39,7 +39,7 @@ export default function ResponsiveCarouselTestimonials() {
     },
     {
       title: "Convenience With Clinical Quality",
-      src: "/middle-aged-asian-man.png",
+      src: "/middle-aged-asian-man.jpg",
       content:
         "As a busy professional, at-home appointments made recovery practical. Sessions were punctual, professional, and easy to schedule around work.",
       author: "James Park, 45",

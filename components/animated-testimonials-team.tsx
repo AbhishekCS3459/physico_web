@@ -17,7 +17,7 @@ const testimonials = [
     rating: 5,
     quote:
       "After my hip replacement, Sarah came to my home twice a week. The convenience was incredible, and I recovered much faster than expected. The personalized care in my own environment made all the difference!",
-    avatar: "/elderly-woman-smiling.png",
+    avatar: "/elderly-woman-smiling.jpg",
     condition: "Hip Replacement Recovery",
     duration: "8 weeks",
   },
@@ -29,7 +29,7 @@ const testimonials = [
     rating: 5,
     quote:
       "The OT assessment helped make my home safer after my stroke. The therapist was professional and made practical recommendations that really work. My family feels so much more confident now.",
-    avatar: "/middle-aged-asian-man.png",
+    avatar: "/middle-aged-asian-man.jpg",
     condition: "Post-Stroke Recovery",
     duration: "12 weeks",
   },
