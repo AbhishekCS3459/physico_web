@@ -15,7 +15,7 @@ import Link from "next/link"
 export const metadata = createPageMetadata({
   title: "Contact Us — Book In-Home Physio",
   description:
-    "Call (587) 586-5566 or email info@physiorehabhome.ca to book mobile physiotherapy in Calgary, Airdrie, Cochrane, Crossfield, and Chestermere. Open 7 days a week.",
+    "Call (587) 586-5566 or email info@physiorehabathome.ca to book mobile physiotherapy in Calgary, Airdrie, Cochrane, Crossfield, and Chestermere. Open 7 days a week.",
   path: "/contact",
   keywords: [
     "contact physiotherapist Calgary",

@@ -324,13 +324,13 @@ export function InteractivePricingContact({ pricing }: { pricing: PricingConfig 
                         <div className="text-muted-foreground">(587) 586-5566</div>
                       </div>
                     </a>
-                    <a href="mailto:info@physiorehabhome.ca" className="flex items-center gap-4 p-4 rounded-xl bg-muted/50 hover:bg-muted transition-colors">
+                    <a href="mailto:info@physiorehabathome.ca" className="flex items-center gap-4 p-4 rounded-xl bg-muted/50 hover:bg-muted transition-colors">
                       <div className="w-11 h-11 rounded-xl bg-accent/10 flex items-center justify-center shrink-0">
                         <Mail className="h-5 w-5 text-accent" />
                       </div>
                       <div>
                         <div className="font-semibold text-sm">Email</div>
-                        <div className="text-muted-foreground">info@physiorehabhome.ca</div>
+                        <div className="text-muted-foreground">info@physiorehabathome.ca</div>
                       </div>
                     </a>
                     <div className="flex items-center gap-4 p-4 rounded-xl bg-muted/50">

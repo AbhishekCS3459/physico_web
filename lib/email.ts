@@ -1,4 +1,9 @@
 import nodemailer from 'nodemailer'
+import { siteConfig } from '@/lib/seo'
+
+/** Where new-booking alerts go. Override with BOOKING_NOTIFICATION_EMAIL; defaults to the clinic inbox. */
+const getBookingNotificationEmail = () =>
+  process.env.BOOKING_NOTIFICATION_EMAIL?.trim() || siteConfig.email
 
 interface BookingEmailData {
   firstName: string
@@ -191,14 +196,16 @@ export const sendBookingConfirmationEmail = async (bookingData: BookingEmailData
     await transporter.sendMail({
       from: process.env.SMTP_FROM || process.env.SMTP_USER,
       to: bookingData.email,
+      replyTo: getBookingNotificationEmail(),
       subject: 'Booking Confirmation - Physio Rehab',
       html: customerEmailHtml,
     })
 
-    // Send email to admin
+    // Send email to the clinic inbox (reply goes straight to the patient)
     await transporter.sendMail({
       from: process.env.SMTP_FROM || process.env.SMTP_USER,
-      to: 'abhishekverman3459@gmail.com',
+      to: getBookingNotificationEmail(),
+      replyTo: bookingData.email,
       subject: `New Booking Request - ${[bookingData.firstName, bookingData.lastName].filter(Boolean).join(" ")}`,
       html: adminEmailHtml,
     })

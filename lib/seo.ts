@@ -9,7 +9,7 @@ export const siteConfig = {
     "Physio Rehab at Home brings licensed mobile physiotherapy, occupational therapy, and massage therapy to your door in Calgary, Airdrie, Cochrane, Crossfield, and Chestermere. Direct billing, evening visits, and same-week appointments when available.",
   phoneDisplay: "(587) 586-5566",
   phoneE164: "+15875865566",
-  email: "info@physiorehabhome.ca",
+  email: "info@physiorehabathome.ca",
   locale: "en_CA",
   language: "en-CA",
   // Calgary approximate geo for local business markup (mobile clinic / service area business).

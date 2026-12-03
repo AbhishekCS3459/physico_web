@@ -45,7 +45,7 @@ export function Footer() {
               </div>
               <div className="flex items-center gap-3 text-sm">
                 <Mail className="h-4 w-4 text-primary" />
-                <span>info@physiorehabhome.ca</span>
+                <span>info@physiorehabathome.ca</span>
               </div>
               <div className="flex items-start gap-3 text-sm">
                 <MapPin className="h-4 w-4 text-primary mt-0.5" />

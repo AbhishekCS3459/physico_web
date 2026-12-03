@@ -128,7 +128,7 @@ export function EnhancedFooter() {
                   <Mail className="h-5 w-5 text-accent" />
                 </div>
                 <div>
-                  <div className="font-semibold">info@physiorehabhome.ca</div>
+                  <div className="font-semibold">info@physiorehabathome.ca</div>
                   <div className="text-sm text-muted-foreground">Email Us</div>
                 </div>
               </div>
