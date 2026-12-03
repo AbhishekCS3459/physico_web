@@ -74,8 +74,11 @@ export async function POST(request: NextRequest) {
       } as any,
     })
 
-    // Send confirmation emails (non-blocking)
-    sendBookingConfirmationEmail({
+    // Send the patient confirmation + admin notification BEFORE responding. On Vercel the function
+    // can be frozen once the response is sent, so fire-and-forget emails are unreliable. The
+    // helper never throws, so an email problem can't fail an already-saved booking.
+    const emailResult = await sendBookingConfirmationEmail({
+      bookingId: booking.id,
       firstName: booking.firstName,
       lastName: booking.lastName,
       email: booking.email,
@@ -96,10 +99,15 @@ export async function POST(request: NextRequest) {
       emergencyContact: booking.emergencyContact,
       specialInstructions: booking.specialInstructions,
       dateOfBirth: booking.dateOfBirth ? booking.dateOfBirth.toISOString() : null,
-    }).catch((error) => {
-      console.error('Failed to send confirmation emails:', error)
-      // Don't fail the request if email fails
     })
+
+    if (!emailResult.success) {
+      console.error('Booking saved but email delivery was incomplete:', {
+        bookingId: booking.id,
+        patientEmailSent: emailResult.patientEmailSent,
+        adminEmailSent: emailResult.adminEmailSent,
+      })
+    }
 
     return NextResponse.json(
       {
